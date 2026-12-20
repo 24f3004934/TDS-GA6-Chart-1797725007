@@ -1,0 +1,5 @@
+import requests
+import json
+
+# Fetch chart page and extract values
+# Publish JSON object with assignment and values
